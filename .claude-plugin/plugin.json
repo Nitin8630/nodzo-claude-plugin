@@ -1,0 +1,20 @@
+{
+  "name": "nodzo-ai",
+  "version": "0.1.0",
+  "description": "Nodzo AI sales-calling insights in Claude: pipeline briefings, call transcript reviews, follow-up tracking, agent performance and lead lookups.",
+  "author": {
+    "name": "Nodzo AI",
+    "url": "https://www.nodzo.ai"
+  },
+  "homepage": "https://www.nodzo.ai",
+  "keywords": [
+    "nodzo",
+    "sales",
+    "calls",
+    "leads",
+    "crm",
+    "follow-ups"
+  ],
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.nodzo.ai/privacy-policy"
+}
